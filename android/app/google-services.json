@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "199174606621",
+    "project_id": "focus-mechanic-516013-q6",
+    "storage_bucket": "focus-mechanic-516013-q6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199174606621:android:fca2ef8933713aa6ec9bf4",
+        "android_client_info": {
+          "package_name": "com.example.blood_donation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSMzMTfnvCHgzVMXX8Ny3BiwQY6yB5Uw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
