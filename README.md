@@ -10,11 +10,25 @@ A Flutter based Blood Donation App that helps people to find blood donors quickl
 
 \- User Registration \& Login with Firebase Authentication
 
-\- Search Donor by Blood Group \& Location
+\- Login / Register- Create an account and login with email and password
 
-\- Create Blood Request
+\- Guest Entry - Open the main page without login
 
-\- Donor List \& Profile
+\- Donor Search - Find donors by blood group and area
+
+\- Eligibility Check - Shows how many days are left and the next eligible date (Example: If input is 03/11/2026, it shows 01/02/2027)
+
+\- Blood Request - Request is saved and donors get notification
+
+\- Smart Matching - Shows the correct donor list for each blood group
+
+\- Emergency SOS - Sends alert to 12 donors and shows confirmation
+
+\- Call 999 - Opens the dialer with 999 on tap
+
+\- Nearby Hospital- Shows hospitals on map with call and directions
+
+\- Story Wall - Post and view stories
 
 \- Real-time Data with Cloud Firestore
 
