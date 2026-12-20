@@ -50,17 +50,19 @@ A Flutter based Blood Donation App that helps people to find blood donors quickl
 
 \## 👩‍💻 Developed By
 
-Israt Jarin Rinky
+Israt Jarin Rinky - ID: 0242310005171009
 
-ID: 0242310005171009
-
-
+Shefat Jahan Rimzim -ID:0242310005171025
 
 \## 🎯 Future Plan
 
-\- Add Hospital Panel
+\-Send SOS to the nearest donors using GPS distance instead of the first 12.
 
-\- Add Push Notification for Emergency Request
+\-Add a verified donor badge and an admin panel to check fake accounts.
 
-\- Add Donor Location with Google Map
+\-Reminder notifications when a donor becomes eligible again.
+
+\-A donation history and certificate for each donor.
+
+\-Connect with hospitals and blood banks to show live blood stock.
 
